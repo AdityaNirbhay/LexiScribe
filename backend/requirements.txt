@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+faster-whisper
+sqlalchemy
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+pydantic-settings
+pydantic[email]
+aiofiles
+soundfile
+numpy
